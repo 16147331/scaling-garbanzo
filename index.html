@@ -1,14 +1,277 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>آموزش برنامه نویسی</title>
-  <meta http-equiv="refresh" content="0; url=https://www.aparat.com/16147331" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آکادمی برنامه‌نویسی محمد طاها</title>
+
+<style>
+:root{
+--primary:#6c5ce7;
+--secondary:#a29bfe;
+--accent:#fd79a8;
+--light:#f9f9f9;
+--dark:#2d3436;
+}
+
+body{
+font-family:'Segoe UI',Tahoma,Verdana;
+margin:0;
+padding:0;
+background:var(--light);
+line-height:1.8;
+color:#333;
+}
+
+header{
+background:linear-gradient(135deg,var(--primary),var(--secondary));
+color:white;
+text-align:center;
+padding:5rem 1rem;
+clip-path:polygon(0 0,100% 0,100% 85%,0 100%);
+}
+
+header h1{
+margin:0;
+font-size:2.3rem;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:2rem;
+}
+
+.section-title{
+text-align:center;
+margin:2rem 0;
+color:var(--dark);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin:2rem 0;
+}
+
+.card{
+background:white;
+border-radius:20px;
+padding:1.5rem;
+text-align:center;
+box-shadow:0 10px 20px rgba(0,0,0,0.05);
+transition:.4s;
+border-bottom:5px solid var(--secondary);
+cursor:pointer;
+}
+
+.card:hover{
+transform:translateY(-10px);
+border-bottom-color:var(--accent);
+}
+
+.card-icon{
+font-size:2.5rem;
+display:block;
+margin-bottom:1rem;
+}
+
+.card h3{
+color:var(--primary);
+margin-bottom:10px;
+}
+
+.about{
+background:white;
+border-radius:30px;
+padding:3rem;
+margin:4rem 0;
+box-shadow:0 20px 40px rgba(0,0,0,0.05);
+border-right:10px solid var(--primary);
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:10px;
+margin-top:20px;
+}
+
+.skill{
+background:#f0edff;
+color:var(--primary);
+padding:8px 18px;
+border-radius:50px;
+font-size:0.85rem;
+font-weight:bold;
+border:1px solid var(--secondary);
+}
+
+.project{
+background:linear-gradient(white,#f0edff);
+border-radius:30px;
+padding:3rem;
+margin:4rem 0;
+text-align:center;
+border:2px solid var(--secondary);
+}
+
+.project img{
+max-width:80%;
+border-radius:20px;
+margin-top:2rem;
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+border:5px solid white;
+}
+
+.contact{
+background:var(--dark);
+color:white;
+border-radius:30px;
+padding:4rem 2rem;
+margin:4rem 0;
+text-align:center;
+}
+
+.btn{
+display:inline-block;
+background:var(--accent);
+color:white;
+padding:18px 50px;
+border-radius:60px;
+text-decoration:none;
+font-size:1.2rem;
+font-weight:bold;
+margin-top:25px;
+transition:.3s;
+box-shadow:0 10px 25px rgba(253,121,168,0.4);
+}
+
+.btn:hover{
+transform:scale(1.1);
+}
+
+footer{
+text-align:center;
+padding:3rem;
+color:#888;
+}
+
+.course-link{
+text-decoration:none;
+color:inherit;
+}
+</style>
 </head>
+
 <body>
-  <p>در حال انتقال به کانال آپارات...</p>
-  <p>اگر منتقل نشدی، روی این لینک بزن:</p>
-  <a href="https://www.aparat.com/16147331">رفتن به کانال آپارات</a>
+
+<header>
+<h1>🚀 آکادمی برنامه‌نویسی محمد طاها</h1>
+<p>جایی که کدها به واقعیت تبدیل می‌شوند</p>
+</header>
+
+<div class="container">
+
+<h2 class="section-title">📚 دوره‌های آموزشی</h2>
+
+<div class="grid">
+
+<a href="https://www.aparat.com/16147331" target="_blank" class="course-link">
+<div class="card">
+<span class="card-icon">🧒</span>
+<h3>Scratch Jr</h3>
+<p>آموزش برنامه‌نویسی پایه برای کودکان با محیط کاملاً تصویری.</p>
+</div>
+</a>
+
+<a href="https://www.aparat.com/16147331" target="_blank" class="course-link">
+<div class="card">
+<span class="card-icon">🐱</span>
+<h3>Scratch 3.0</h3>
+<p>ساخت بازی، انیمیشن و داستان تعاملی با گربه محبوب اسکرچ.</p>
+</div>
+</a>
+
+<a href="https://www.aparat.com/16147331" target="_blank" class="course-link">
+<div class="card">
+<span class="card-icon">🤖</span>
+<h3>mBlock & Robotics</h3>
+<p>یادگیری رباتیک، سنسورها و ساخت پروژه‌های واقعی.</p>
+</div>
+</a>
+
+<a href="https://www.aparat.com/16147331" target="_blank" class="course-link">
+<div class="card">
+<span class="card-icon">🐍</span>
+<h3>Python</h3>
+<p>آموزش حرفه‌ای پایتون برای توسعه، هوش مصنوعی و پروژه‌های پیشرفته.</p>
+</div>
+</a>
+
+<a href="https://www.aparat.com/16147331" target="_blank" class="course-link">
+<div class="card">
+<span class="card-icon">🧠</span>
+<h3>هوش مصنوعی</h3>
+<p>آشنایی با یادگیری ماشین و ساخت سیستم‌های هوشمند.</p>
+</div>
+</a>
+
+</div>
+
+<div class="about">
+<h2>👨‍🏫 درباره مدرس (محمد طاها)</h2>
+<p>
+من محمد طاها هستم؛ مدرس برنامه‌نویسی، عاشق تکنولوژی و شیفته دنیای کدنویسی. از زمانی که با کامپیوتر آشنا شدم، همیشه برایم سوال بود که «پشت صحنه‌ی این برنامه‌ها چه خبر است؟» همین کنجکاوی باعث شد وارد دنیای برنامه‌نویسی، رباتیک و هوش مصنوعی شوم.
+</p>
+
+<p>
+در آکادمی من، هدف فقط یاد دادن چند خط کد نیست؛ هدف این است که هنرجوها منطق برنامه‌نویسی، حل مسئله، تفکر الگوریتمی و خلاقیت دیجیتال را یاد بگیرند. من تلاش می‌کنم مفاهیم پیچیده را به ساده‌ترین و کاربردی‌ترین شکل ممکن آموزش بدهم، طوری که حتی سخت‌ترین مباحث هم قابل فهم و جذاب شوند.
+</p>
+
+<p>
+تجربه کار با Scratch، Python، mBlock، الکترونیک و مکانیک رباتیک به من کمک کرده تا آموزش‌ها کاملاً عملی و پروژه‌محور باشند. باور دارم بهترین یادگیری زمانی اتفاق می‌افتد که هنرجو خودش بسازد، آزمایش کند و اشتباه کند — چون هر خطا یک قدم به حرفه‌ای‌تر شدن نزدیک‌ترمان می‌کند.
+</p>
+
+<p>
+هدف من ساختن نسلی خلاق، با اعتمادبه‌نفس و آماده برای آینده دیجیتال است؛ نسلی که فقط مصرف‌کننده تکنولوژی نباشد، بلکه خودش خالق آن باشد.
+</p>
+
+<div class="skills">
+<span class="skill">🏆 ICDL 1 & 2</span>
+<span class="skill">⚙️ مکانیک رباتیک</span>
+<span class="skill">⚡ الکترونیک</span>
+<span class="skill">🐍 Python Developer</span>
+<span class="skill">🐱 Scratch Instructor</span>
+<span class="skill">🤖 mBlock Expert</span>
+<span class="skill">🌐 HTML / CSS</span>
+</div>
+</div>
+
+<div class="project">
+<h2>🎮 پروژه برتر ماه</h2>
+<p>به زودی بهترین پروژه ساخته شده در آکادمی اینجا نمایش داده می‌شود.</p>
+<img src="https://via.placeholder.com/800x450.png?text=Coming+Soon" alt="پروژه برتر">
+</div>
+
+<div class="contact">
+<h2>💬 تالار گفتگو و پرسش‌وپاسخ</h2>
+<p>هر سوالی داری از طریق فرم زیر بپرس.</p>
+
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSeQaF223gdlD45e6BoCSRr9yQcGzXP4FdyEHSO7Tf3syiAGxQ/viewform" 
+target="_blank" 
+class="btn">
+شروع گفتگو با محمد طاها
+</a>
+
+</div>
+
+</div>
+
+<footer>
+تمامی حقوق محفوظ است © ۲۰۲۶ | طراحی شده توسط محمد طاها
+</footer>
+
 </body>
 </html>
